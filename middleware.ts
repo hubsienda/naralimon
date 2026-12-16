@@ -46,5 +46,24 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: INACTIVE_PUBLIC_PREFIXES.map((prefix) => `${prefix}/:path*`),
+  // Next.js requires a static matcher array for build-time analysis.
+  matcher: [
+    "/nosotros/:path*",
+    "/contacto/:path*",
+    "/api/contact/:path*",
+    "/representacion-comercial/:path*",
+    "/intermediacion-alimentaria/:path*",
+    "/aprovisionamiento/:path*",
+    "/historias/:path*",
+    "/klans/:path*",
+    "/naralimon/:path*",
+    "/en/about/:path*",
+    "/en/contact/:path*",
+    "/en/sales-representation/:path*",
+    "/en/food-brokerage/:path*",
+    "/en/sourcing/:path*",
+    "/en/stories/:path*",
+    "/en/klans/:path*",
+    "/en/naralimon/:path*",
+  ],
 };
