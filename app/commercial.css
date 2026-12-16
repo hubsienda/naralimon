@@ -1038,3 +1038,116 @@ h1, h2, h3 {
     max-height: calc(100dvh - 2rem - env(safe-area-inset-top));
   }
 }
+
+
+/* Creative-production transition: intentional, compact coming-soon website.
+   Brand colours retained; no brokerage sections or contact calls to action. */
+.naralimon-teaser {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  min-height: max(560px, calc(100svh - 330px));
+  padding: clamp(5rem, 11vw, 8rem) 0;
+  background: #fff8e9;
+  color: #242126;
+}
+.naralimon-teaser::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 92% 18%, rgba(173, 255, 41, .32), transparent 32%),
+    radial-gradient(circle at 0% 95%, rgba(255, 168, 0, .13), transparent 40%);
+}
+.teaser-decoration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.teaser-shape-one {
+  position: absolute;
+  width: clamp(230px, 38vw, 560px);
+  aspect-ratio: 1;
+  right: max(-14vw, -170px);
+  top: -12%;
+  border: clamp(30px, 6vw, 80px) solid #adff29;
+  border-radius: 50%;
+  opacity: .73;
+}
+.teaser-shape-two {
+  position: absolute;
+  width: clamp(100px, 16vw, 230px);
+  height: clamp(100px, 16vw, 230px);
+  right: 12%;
+  bottom: -16%;
+  border: clamp(20px, 3vw, 38px) solid #ffa800;
+  transform: rotate(22deg);
+  opacity: .62;
+}
+.teaser-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1180px;
+}
+.teaser-kicker {
+  margin: 0 0 1.8rem;
+  font-family: var(--font-sans), sans-serif;
+  font-size: .79rem;
+  font-weight: 900;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+.naralimon-teaser h1 {
+  max-width: 990px;
+  margin: 0;
+  font-family: var(--font-sans), sans-serif;
+  font-size: clamp(3.05rem, 7.3vw, 7.35rem);
+  font-weight: 900;
+  line-height: 1.055;
+  letter-spacing: -.052em;
+  text-wrap: balance;
+}
+.teaser-lead {
+  max-width: 740px;
+  margin: clamp(1.7rem, 4vw, 2.8rem) 0 0;
+  font-size: clamp(1.15rem, 1.75vw, 1.43rem);
+  font-weight: 550;
+  line-height: 1.68;
+}
+.teaser-coming {
+  display: inline-block;
+  margin: 2.4rem 0 0;
+  padding: .85rem 0 0;
+  border-top: 5px solid #ffa800;
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  font-weight: 900;
+  letter-spacing: .15em;
+}
+.teaser-language-nav {
+  display: flex;
+  align-items: center;
+  font-weight: 850;
+  color: #fff;
+}
+@media (max-width: 700px) {
+  .naralimon-teaser {
+    min-height: 65svh;
+    padding: 5rem 0 5.5rem;
+  }
+  .naralimon-teaser h1 {
+    font-size: clamp(2.6rem, 11vw, 4.65rem);
+  }
+  .teaser-shape-one {
+    right: -120px;
+    top: -45px;
+    opacity: .35;
+  }
+  .teaser-shape-two { opacity: .3; }
+  .teaser-lead { max-width: 36rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .naralimon-teaser *, .naralimon-teaser::before { animation: none !important; }
+}

@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { getPublicCopy } from "@/lib/public-content";
 import type { Locale } from "@/lib/types";
-import BackToTopButton from "./BackToTopButton";
 import CookieSettingsButton from "./CookieSettingsButton";
 
 export default function Footer({ locale }: { locale: Locale }) {
@@ -28,8 +27,7 @@ export default function Footer({ locale }: { locale: Locale }) {
             <strong>NARALIMON</strong>
             {legal.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}
             <CookieSettingsButton label={c.manageCookies} />
-            <BackToTopButton locale={locale} />
-          </div>
+            </div>
         </div>
       </div>
     </footer>

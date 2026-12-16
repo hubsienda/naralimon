@@ -6,13 +6,10 @@ import type { Locale } from "@/lib/types";
 
 const esToEn: Record<string, string> = {
   "/": "/en",
-  "/nosotros": "/en/about",
-  "/contacto": "/en/contact",
   "/privacidad": "/en/privacy",
   "/cookies": "/en/cookies",
   "/aviso-legal": "/en/legal",
 };
-
 const enToEs = Object.fromEntries(Object.entries(esToEn).map(([es, en]) => [en, es])) as Record<string, string>;
 
 export default function LanguageSwitcher({ locale }: { locale: Locale }) {

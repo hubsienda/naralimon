@@ -3,8 +3,8 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   locale: "es",
-  title: "Naralimon | Brokerage Comercial y Desarrollo de Mercados",
-  description: "Agencia independiente de brokerage comercial, comercialización de productos y desarrollo de mercados para fabricantes, proveedores, distribuidores y compradores profesionales.",
+  title: "Naralimon | Algo extraordinario está tomando forma",
+  description: "Naralimon prepara una nueva etapa llena de ideas originales, creaciones inesperadas y proyectos por descubrir. Muy pronto.",
   path: "/",
   alternatePath: "/en",
 });

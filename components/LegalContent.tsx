@@ -4,8 +4,8 @@ import type { Locale } from "@/lib/types";
 
 type LegalKind = "privacy" | "cookies" | "legal";
 
-const LAST_UPDATED_ES = "2 de noviembre de 2026";
-const LAST_UPDATED_EN = "2 November 2026";
+const LAST_UPDATED_ES = "16 de diciembre de 2026";
+const LAST_UPDATED_EN = "16 December 2026";
 
 function OwnerDetails({ locale }: { locale: Locale }) {
   const legal = siteConfig.legal;
@@ -51,8 +51,8 @@ function PrivacyContent({ locale }: { locale: Locale }) {
         <h2>{es ? "3. Datos tratados" : "3. Personal data processed"}</h2>
         <p>
           {es
-            ? "Naralimon puede tratar los datos que facilites mediante el formulario de contacto y otras comunicaciones directas. El formulario comercial recoge nombre, empresa, email, teléfono opcional, tipo de consulta, producto o interés comercial, mensaje, idioma y fecha/hora del envío."
-            : "Naralimon may process data you provide through the contact form and other direct communications. The commercial enquiry form collects name, company, email, optional telephone number, enquiry type, product or commercial interest, message, language and the date/time of submission."}
+            ? "Naralimon puede tratar los datos que facilites mediante el formulario de contacto y otras comunicaciones directas. Actualmente no se ofrece un formulario de contacto público. Si nos escribes por correo electrónico, podemos tratar tu dirección y la información incluida en el mensaje."
+            : "Naralimon may process data you provide through the contact form and other direct communications. There is currently no public contact form. If you email us, we may process your email address and any information contained in your message."}
         </p>
         <p>
           {es
@@ -64,9 +64,9 @@ function PrivacyContent({ locale }: { locale: Locale }) {
       <section>
         <h2>{es ? "4. Finalidades del tratamiento" : "4. Purposes of processing"}</h2>
         <ul>
-          <li>{es ? "responder consultas comerciales y otras comunicaciones;" : "respond to commercial enquiries and other communications;"}</li>
-          <li>{es ? "valorar posibles oportunidades de representación, intermediación o aprovisionamiento;" : "assess potential representation, brokerage or sourcing opportunities;"}</li>
-          <li>{es ? "gestionar comunicaciones precontractuales solicitadas por la persona interesada;" : "manage pre-contractual communications requested by the data subject;"}</li>
+          <li>{es ? "responder a comunicaciones recibidas por correo electrónico;" : "respond to communications received by email;"}</li>
+          <li>{es ? "atender solicitudes de información relacionadas con Naralimon;" : "deal with requests for information about Naralimon;"}</li>
+          <li>{es ? "gestionar comunicaciones solicitadas por la persona interesada;" : "handle communications requested by the data subject;"}</li>
           <li>{es ? "medir y analizar el uso del sitio cuando se haya aceptado la categoría Analítica;" : "measure and analyse website use where the Analytics category has been accepted;"}</li>
           <li>{es ? "mantener la seguridad, integridad y funcionamiento técnico del sitio;" : "maintain the security, integrity and technical operation of the site;"}</li>
           <li>{es ? "cumplir obligaciones legales aplicables." : "comply with applicable legal obligations."}</li>
@@ -77,17 +77,17 @@ function PrivacyContent({ locale }: { locale: Locale }) {
         <h2>{es ? "5. Base jurídica" : "5. Legal bases"}</h2>
         <p>
           {es
-            ? "Cuando una consulta se refiere a una posible relación comercial, el tratamiento puede ser necesario para aplicar medidas precontractuales solicitadas por la persona interesada. Google Analytics se basa en el consentimiento y no se carga antes de obtenerlo. El cumplimiento de obligaciones legales constituye la base cuando corresponda. El interés legítimo puede resultar aplicable de forma limitada para proteger la seguridad e integridad técnica del sitio o atender comunicaciones generales, siempre que no prevalezcan los derechos y libertades de la persona interesada."
-            : "Where an enquiry concerns a possible commercial relationship, processing may be necessary to take pre-contractual steps requested by the data subject. Google Analytics relies on consent and does not load before consent is obtained. Compliance with legal obligations provides the basis where applicable. Legitimate interests may apply on a limited basis to protect the security and technical integrity of the site or deal with general communications, provided those interests are not overridden by the rights and freedoms of the individual."}
+            ? "Cuando una comunicación se refiera a una posible relación contractual, el tratamiento puede ser necesario para adoptar medidas precontractuales solicitadas por la persona interesada. Google Analytics se basa en el consentimiento y no se carga antes de obtenerlo. El cumplimiento de obligaciones legales constituye la base cuando corresponda. El interés legítimo puede resultar aplicable de forma limitada para proteger la seguridad e integridad técnica del sitio o atender comunicaciones generales, siempre que no prevalezcan los derechos y libertades de la persona interesada."
+            : "Where a communication concerns a potential contractual relationship, processing may be necessary to take pre-contractual steps requested by the individual. Google Analytics relies on consent and does not load before consent is obtained. Compliance with legal obligations provides the basis where applicable. Legitimate interests may apply on a limited basis to protect the security and technical integrity of the site or deal with general communications, provided those interests are not overridden by the rights and freedoms of the individual."}
         </p>
       </section>
 
       <section>
-        <h2>{es ? "6. Formulario de contacto y correo electrónico" : "6. Contact form and email"}</h2>
+        <h2>{es ? "6. Contacto por correo electrónico" : "6. Contact by email"}</h2>
         <p>
           {es
-            ? "Los mensajes enviados desde el formulario de contacto se remiten mediante un proceso de correo del servidor a naralimongroup@naralimon.com. El email facilitado se utiliza como dirección de respuesta (Reply-To). El sitio no crea una base de datos independiente de consultas. La entrega del correo utiliza la infraestructura configurada para Naralimon, actualmente Google Workspace."
-            : "Messages submitted through the contact form are sent by a server-side mail process to naralimongroup@naralimon.com. The email address provided is used as the Reply-To address. The website does not create a separate enquiries database. Email delivery uses the infrastructure configured for Naralimon, currently Google Workspace."}
+            ? "Durante esta etapa, naralimon.com no dispone de un formulario de contacto público. Las comunicaciones pueden dirigirse a naralimongroup@naralimon.com, utilizando el servicio de correo de Naralimon, actualmente Google Workspace. El sitio no crea una base de datos independiente de consultas."
+            : "During this period, naralimon.com does not offer a public contact form. Communications may be sent to naralimongroup@naralimon.com using Naralimon's current email provider, Google Workspace. The website does not create a separate enquiries database."}
         </p>
       </section>
 
@@ -104,8 +104,8 @@ function PrivacyContent({ locale }: { locale: Locale }) {
         <h2>{es ? "8. Conservación" : "8. Retention"}</h2>
         <p>
           {es
-            ? "Los datos personales se conservarán únicamente durante el tiempo necesario para la finalidad correspondiente y, cuando resulte aplicable, durante los periodos exigidos por obligaciones legales. Las consultas comerciales se conservarán durante el tiempo necesario para gestionarlas, evaluar la oportunidad y atender posibles obligaciones relacionadas. La conservación de datos de Analytics depende de la configuración aplicable del servicio."
-            : "Personal data will be retained only for as long as necessary for the relevant purpose and, where applicable, for periods required by law. Commercial enquiries will be retained for as long as needed to deal with them, assess the opportunity and meet any related obligations. Retention of Analytics data depends on the applicable service configuration."}
+            ? "Los datos personales se conservarán únicamente durante el tiempo necesario para la finalidad correspondiente y, cuando resulte aplicable, durante los periodos exigidos por obligaciones legales. Las comunicaciones recibidas por correo electrónico se conservarán durante el tiempo necesario para atenderlas y cumplir las obligaciones legales que correspondan. La conservación de datos de Analytics depende de la configuración aplicable del servicio."
+            : "Personal data will be retained only for as long as necessary for the relevant purpose and, where applicable, for periods required by law. Communications received by email will be retained for as long as needed to respond and to comply with any applicable legal obligations. Retention of Analytics data depends on the applicable service configuration."}
         </p>
       </section>
 
@@ -149,8 +149,8 @@ function PrivacyContent({ locale }: { locale: Locale }) {
         <h2>{es ? "13. Menores" : "13. Children"}</h2>
         <p>
           {es
-            ? "El sitio comercial no está dirigido a menores ni diseñado para recoger sus datos personales. Si se detectara que se han facilitado datos de un menor sin la base o autorización necesaria, se adoptarán las medidas oportunas conforme a la normativa aplicable."
-            : "The commercial site is not directed at children or designed to collect their personal data. If it becomes apparent that a child's data has been provided without the necessary legal basis or authorisation, appropriate steps will be taken in accordance with applicable law."}
+            ? "El sitio no está dirigido a menores ni diseñado para recoger sus datos personales. Si se detectara que se han facilitado datos de un menor sin la base o autorización necesaria, se adoptarán las medidas oportunas conforme a la normativa aplicable."
+            : "The site is not directed at children or designed to collect their personal data. If it becomes apparent that a child's data has been provided without the necessary legal basis or authorisation, appropriate steps will be taken in accordance with applicable law."}
         </p>
       </section>
 
@@ -302,8 +302,8 @@ function LegalNoticeContent({ locale }: { locale: Locale }) {
       <section><h2>{es ? "1. Titular del sitio" : "1. Website owner"}</h2><LegalNoticeOwnerDetails locale={locale} /></section>
       <section><h2>{es ? "2. Propiedad intelectual" : "2. Intellectual property"}</h2><p>{es ? "Salvo indicación en contrario, la identidad Naralimon, sus textos, diseños, ilustraciones, juegos, materiales y demás contenidos del sitio están protegidos por los derechos que correspondan a sus respectivos titulares. El acceso al sitio no transfiere derechos de propiedad intelectual o industrial." : "Unless stated otherwise, the Naralimon identity, texts, designs, illustrations, games, materials and other site content are protected by the rights belonging to their respective owners. Access to the site does not transfer intellectual or industrial property rights."}</p></section>
       <section><h2>{es ? "3. Uso permitido" : "3. Permitted use"}</h2><p>{es ? "Puedes navegar, compartir enlaces y utilizar las funciones públicas para su finalidad prevista. No puedes atribuirte los contenidos, explotarlos comercialmente sin autorización, interferir con el sitio o utilizarlo de forma ilícita." : "You may browse, share links and use public features for their intended purpose. You may not claim ownership of content, exploit it commercially without permission, interfere with the site or use it unlawfully."}</p></section>
-      <section><h2>{es ? "4. Disponibilidad y responsabilidad" : "4. Availability and liability"}</h2><p>{es ? "Naralimon procura mantener el sitio disponible y correcto, pero no garantiza disponibilidad ininterrumpida ni que todo contenido permanezca sin cambios. La información comercial publicada tiene carácter general y no sustituye la verificación de las condiciones concretas de cada operación." : "Naralimon aims to keep the site available and accurate, but does not guarantee uninterrupted availability or that all content will remain unchanged. Commercial information published on the site is general and does not replace verification of the specific terms of each transaction."}</p></section>
-      <section><h2>{es ? "5. Enlaces de terceros" : "5. Third-party links"}</h2><p>{es ? "El sitio puede enlazar a proyectos y recursos externos, como Naralimon Originals o KLANZ. Esos sitios y servicios tienen sus propias condiciones y políticas y Naralimon no controla su contenido o disponibilidad." : "The site may link to external projects and resources such as Naralimon Originals or KLANZ. Those sites and services have their own terms and policies and Naralimon does not control their content or availability."}</p></section>
+      <section><h2>{es ? "4. Disponibilidad y responsabilidad" : "4. Availability and liability"}</h2><p>{es ? "Naralimon procura mantener el sitio disponible y correcto, pero no garantiza disponibilidad ininterrumpida ni que todo contenido permanezca sin cambios. La información publicada en el sitio tiene carácter general y puede actualizarse durante el desarrollo de nuevas actividades." : "Naralimon aims to keep the site available and accurate, but does not guarantee uninterrupted availability or that all content will remain unchanged. Information published on the site is general and may be updated as new activities are developed."}</p></section>
+      <section><h2>{es ? "5. Enlaces de terceros" : "5. Third-party links"}</h2><p>{es ? "El sitio puede incluir enlaces a recursos externos. Los sitios de terceros se rigen por sus propias condiciones y políticas, y Naralimon no controla su contenido o disponibilidad." : "The site may include links to external resources. Third-party sites are governed by their own terms and policies, and Naralimon does not control their content or availability."}</p></section>
       <section>
         <h2>{es ? "6. Ley y jurisdicción" : "6. Governing law and jurisdiction"}</h2>
         <p>
